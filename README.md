@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,100:FF9900&height=95&section=header&animation=twinkling" width="100%" alt="Header" />
+  <img src="assets/ban-top.png" width="100%" alt="Header" />
 </div>
 
 <div align="center">
@@ -318,5 +318,5 @@ static const NodeConfig eqryko = {
 ```
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,100:FF9900&height=85&section=footer&animation=twinkling" width="100%" alt="Footer" />
+  <img src="assets/ban-bottom.png" width="100%" alt="Footer" />
 </div>
