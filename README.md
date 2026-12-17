@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-banner.png" width="100%" alt="Eqryko Header" />
+  <img src="https://raw.githubusercontent.com/Eqryko/Eqryko/media/assets/hero-banner.png" width="100%" alt="Eqryko Header" />
   <img src="https://img.shields.io/badge/NODE-EQRYKO%40ORBITAL-FF9900?style=flat-square&labelColor=0D1117" alt="Node" />
   <img src="https://img.shields.io/badge/OS-FEDORA_KDE_45-51A2DA?style=flat-square&labelColor=0D1117&logo=fedora&logoColor=51A2DA" alt="Fedora" />
   <img src="https://img.shields.io/badge/SYS-ONLINE-2EA043?style=flat-square&labelColor=0D1117" alt="Status" />
@@ -309,5 +309,5 @@ static const NodeConfig eqryko = {
 ```
 
 <div align="center">
-  <img src="assets/ban-bottom.png" width="100%" alt="Footer" />
+  <img src="https://raw.githubusercontent.com/Eqryko/Eqryko/media/assets/ban-bottom.png" width="100%" alt="Footer" />
 </div>
