@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="EQRYKO Orbital Terminal Hero">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .twinkle1 { animation: twinkle 3.4s ease-in-out infinite; }
+      .twinkle2 { animation: twinkle 4.8s ease-in-out 1.2s infinite; }
+      .twinkle3 { animation: twinkle 2.9s ease-in-out 0.6s infinite; }
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      .cycle1 { animation: cycle 16s ease-in-out infinite; opacity: 0; }
+      .cycle2 { animation: cycle 16s ease-in-out 4s infinite; opacity: 0; }
+      .cycle3 { animation: cycle 16s ease-in-out 8s infinite; opacity: 0; }
+      .cycle4 { animation: cycle 16s ease-in-out 12s infinite; opacity: 0; }
+      .dashflow { animation: dashflow 8s linear infinite; }
+
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.1; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.5; }
+        50% { opacity: 1; }
+      }
+      @keyframes dashflow {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: -120; }
+      }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(6px); }
+        4%, 21% { opacity: 1; transform: translateY(0px); }
+        25%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+    </style>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A0F" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#090D14" />
+    </linearGradient>
+
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF9900" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#FF9900" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FF9900" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cyanHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#51A2DA" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#51A2DA" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="sphereGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#261907" />
+      <stop offset="60%" stop-color="#0E131B" />
+      <stop offset="100%" stop-color="#06080C" />
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5E0" />
+      <stop offset="45%" stop-color="#FFB84D" />
+      <stop offset="100%" stop-color="#FF7A00" />
+    </linearGradient>
+
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF9900" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#FF9900" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#51A2DA" stop-opacity="0.15" />
+    </linearGradient>
+
+    <linearGradient id="scanSweep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF9900" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF9900" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#FF9900" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE0A3" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFE0A3" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FFE0A3" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#8B949E" stroke-width="0.5" stroke-opacity="0.09" />
+    </pattern>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.18" />
+    </pattern>
+
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="6" y="6" width="988" height="308" rx="14" />
+    </clipPath>
+
+    <clipPath id="waveClip">
+      <rect x="362" y="254" width="596" height="40" rx="4" />
+    </clipPath>
+
+    <clipPath id="ruleClip">
+      <rect x="362" y="164" width="596" height="4" />
+    </clipPath>
+
+    <path id="orbit1" d="M -112,0 A 112,30 0 1,0 112,0 A 112,30 0 1,0 -112,0" />
+    <path id="orbit2" d="M -94,0 A 94,23 0 1,0 94,0 A 94,23 0 1,0 -94,0" />
+  </defs>
+
+  
+  <rect x="6" y="6" width="988" height="308" rx="14" fill="url(#bgGrad)" stroke="#232C3B" stroke-width="1.5" />
+
+  <g clip-path="url(#cardClip)">
+    <rect x="6" y="6" width="988" height="308" fill="url(#grid)" />
+    <ellipse cx="184" cy="168" rx="220" ry="150" fill="url(#amberHalo)" />
+    <ellipse cx="890" cy="80" rx="200" ry="130" fill="url(#cyanHalo)" />
+
+    
+    <g fill="#E6EDF3">
+      <circle cx="54" cy="72" r="1.2" class="twinkle1" />
+      <circle cx="96" cy="118" r="0.9" class="twinkle2" />
+      <circle cx="42" cy="242" r="1.1" class="twinkle3" />
+      <circle cx="288" cy="64" r="1.2" class="twinkle2" />
+      <circle cx="304" cy="212" r="0.8" class="twinkle1" />
+      <circle cx="410" cy="62" r="0.9" class="twinkle3" />
+      <circle cx="585" cy="54" r="1.1" class="twinkle1" />
+      <circle cx="718" cy="68" r="0.9" class="twinkle2" />
+      <circle cx="940" cy="64" r="1.2" class="twinkle3" />
+      <circle cx="962" cy="186" r="1.0" class="twinkle1" />
+      <circle cx="256" cy="264" r="0.9" class="twinkle3" />
+      <circle cx="678" cy="248" r="0.8" class="twinkle2" />
+    </g>
+
+    
+    <rect x="6" y="0" width="988" height="44" fill="url(#scanSweep)">
+      <animate attributeName="y" from="-44" to="320" dur="7s" repeatCount="indefinite" />
+    </rect>
+    <rect x="6" y="6" width="988" height="308" fill="url(#scanlines)" opacity="0.45" />
+  </g>
+
+  
+  <g fill="none" stroke="#FF9900" stroke-width="2" stroke-linecap="square">
+    <path d="M 18 32 L 18 18 L 32 18" />
+    <path d="M 968 18 L 982 18 L 982 32" />
+    <path d="M 18 288 L 18 302 L 32 302" />
+    <path d="M 968 302 L 982 302 L 982 288" />
+  </g>
+
+  
+  <circle cx="38" cy="27" r="3.5" fill="#3FB950" class="pulse" />
+  <text x="50" y="31" class="mono" font-size="11" fill="#C9D1D9" letter-spacing="1.4">SYS // <tspan fill="#3FB950" font-weight="700">ONLINE</tspan><tspan fill="#484F58">  ·  </tspan>NODE: <tspan fill="#FF9900" font-weight="700">EQRYKO@ORBITAL</tspan></text>
+  <text x="960" y="31" text-anchor="end" class="mono" font-size="11" fill="#8B949E" letter-spacing="1.2">FEDORA KDE 45<tspan fill="#484F58">  ·  </tspan><tspan fill="#51A2DA">1420.405 MHz</tspan><tspan fill="#484F58">  ·  </tspan>ADDR 0x0000</text>
+  <line x1="26" y1="43" x2="974" y2="43" stroke="#212836" stroke-width="1" />
+
+  
+  <g>
+    
+    <circle cx="184" cy="166" r="102" fill="none" stroke="#FF9900" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="0 184 166" to="360 184 166" dur="48s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="184" cy="166" r="88" fill="none" stroke="#51A2DA" stroke-opacity="0.16" stroke-width="0.9" stroke-dasharray="18 14 4 14">
+      <animateTransform attributeName="transform" type="rotate" from="360 184 166" to="0 184 166" dur="36s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <circle cx="184" cy="166" r="60" fill="url(#sphereGrad)" stroke="#FF9900" stroke-opacity="0.55" stroke-width="1.2" />
+    <g fill="none" stroke="#FF9900" stroke-opacity="0.24" stroke-width="0.8">
+      <ellipse cx="184" cy="166" rx="60" ry="14" />
+      <ellipse cx="184" cy="166" rx="60" ry="34" />
+      <ellipse cx="184" cy="166" rx="60" ry="49" />
+      <ellipse cx="184" cy="166" rx="18" ry="60" />
+      <ellipse cx="184" cy="166" rx="40" ry="60" />
+      <line x1="124" y1="166" x2="244" y2="166" />
+      <line x1="184" y1="106" x2="184" y2="226" />
+    </g>
+
+    
+    <circle cx="198" cy="152" r="2.8" fill="#FFC266" class="pulse" />
+    <circle cx="198" cy="152" r="6" fill="none" stroke="#FF9900" stroke-opacity="0.7" stroke-width="1">
+      <animate attributeName="r" values="3;14;3" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0;0.9" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <g transform="translate(184 166) rotate(-22)">
+      <ellipse cx="0" cy="0" rx="112" ry="30" fill="none" stroke="#FF9900" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="6 5" class="dashflow" />
+      <g filter="url(#glow)">
+        <circle r="4.2" fill="#FF9900">
+          <animateMotion dur="8.5s" repeatCount="indefinite">
+            <mpath />
+          </animateMotion>
+        </circle>
+        <circle r="1.8" fill="#FFFFFF">
+          <animateMotion dur="8.5s" repeatCount="indefinite">
+            <mpath />
+          </animateMotion>
+        </circle>
+      </g>
+    </g>
+
+    
+    <g transform="translate(184 166) rotate(20)">
+      <ellipse cx="0" cy="0" rx="94" ry="23" fill="none" stroke="#51A2DA" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="3 6" />
+      <circle r="2.8" fill="#51A2DA" filter="url(#glow)">
+        <animateMotion dur="12.5s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
+          <mpath />
+        </animateMotion>
+      </circle>
+    </g>
+
+    
+    <text x="184" y="286" text-anchor="middle" class="mono" font-size="10" fill="#8B949E" letter-spacing="1.6">TX // <tspan fill="#FF9900">RENDEZVOUS</tspan> · LOCKED</text>
+  </g>
+
+  
+  <line x1="332" y1="62" x2="332" y2="288" stroke="#1E2633" stroke-width="1" stroke-dasharray="4 4" />
+
+  
+  <text x="362" y="76" class="mono" font-size="11" fill="#FF9900" letter-spacing="1.6">[ 0x0000 :: INIT_SEQUENCE ]<tspan fill="#30363D">  ────────────────  </tspan><tspan fill="#8B949E">TTY1</tspan></text>
+
+  
+  <text x="364" y="150" class="mono" font-size="74" font-weight="900" letter-spacing="10" fill="#51A2DA" opacity="0.16">EQRYKO</text>
+  <text x="362" y="148" class="mono" font-size="74" font-weight="900" letter-spacing="10" fill="#FF6A00" opacity="0.32" filter="url(#softGlow)">EQRYKO</text>
+  <text x="362" y="148" class="mono" font-size="74" font-weight="900" letter-spacing="10" fill="url(#titleGrad)">EQRYKO</text>
+
+  
+  <g>
+    <rect x="746" y="96" width="212" height="52" rx="6" fill="#0F1622" stroke="#283344" stroke-width="1" />
+    <rect x="746" y="96" width="3" height="52" rx="1.5" fill="#FF9900" />
+    <text x="760" y="117" class="mono" font-size="10" fill="#8B949E" letter-spacing="1.1">TIER   :: <tspan fill="#E6EDF3" font-weight="700">PRO NODE</tspan></text>
+    <text x="760" y="136" class="mono" font-size="10" fill="#8B949E" letter-spacing="1.1">HEAP   :: <tspan fill="#3FB950" font-weight="700">0 LEAKS</tspan>  <tspan fill="#FF9900" class="blink">▮</tspan></text>
+  </g>
+
+  
+  <rect x="362" y="165" width="596" height="2" fill="url(#ruleGrad)" />
+  <g clip-path="url(#ruleClip)">
+    <rect x="260" y="164" width="110" height="4" fill="url(#pulseBeam)">
+      <animate attributeName="x" from="250" to="970" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  
+  <g class="mono" font-size="15.5" font-weight="600" letter-spacing="0.3">
+    <text x="362" y="196" fill="#E6EDF3" class="cycle1"><tspan fill="#FF9900">&gt;_ </tspan>Computer, Communications &amp; Electronic Engineering</text>
+    <text x="362" y="196" fill="#E6EDF3" class="cycle2"><tspan fill="#FF9900">&gt;_ </tspan>systems programming :: <tspan fill="#FFC266">C / C++</tspan> · pointers &amp; memory</text>
+    <text x="362" y="196" fill="#E6EDF3" class="cycle3"><tspan fill="#FF9900">&gt;_ </tspan>embedded hardware  |  networking  |  <tspan fill="#51A2DA">Fedora KDE 45</tspan></text>
+    <text x="362" y="196" fill="#E6EDF3" class="cycle4"><tspan fill="#FF9900">&gt;_ </tspan>deep-space archive :: <tspan fill="#FF9900">Project-Rendezvous</tspan> [TX]</text>
+  </g>
+
+  
+  <g class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">
+    <rect x="362" y="216" width="128" height="25" rx="4" fill="#131922" stroke="#FF9900" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="378" cy="228.5" r="3" fill="#FF9900" />
+    <text x="389" y="232.5" fill="#E6EDF3">C / C++</text>
+
+    <rect x="502" y="216" width="136" height="25" rx="4" fill="#131922" stroke="#3FB950" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="518" cy="228.5" r="3" fill="#3FB950" />
+    <text x="529" y="232.5" fill="#E6EDF3">EMBEDDED</text>
+
+    <rect x="650" y="216" width="136" height="25" rx="4" fill="#131922" stroke="#51A2DA" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="666" cy="228.5" r="3" fill="#51A2DA" />
+    <text x="677" y="232.5" fill="#E6EDF3">NETWORKS</text>
+
+    <rect x="798" y="216" width="160" height="25" rx="4" fill="#131922" stroke="#FFC266" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="814" cy="228.5" r="3" fill="#FFC266" class="pulse" />
+    <text x="825" y="232.5" fill="#E6EDF3">DEEP SPACE TX</text>
+  </g>
+
+  
+  <rect x="362" y="254" width="596" height="40" rx="4" fill="#080C12" stroke="#1E2633" stroke-width="1" />
+  <line x1="362" y1="274" x2="958" y2="274" stroke="#1E2633" stroke-width="1" stroke-dasharray="3 5" />
+  <g clip-path="url(#waveClip)">
+    <g>
+      <path d="M 362,274 Q 392,256 422,274 T 482,274 T 542,274 T 602,274 T 662,274 T 722,274 T 782,274 T 842,274 T 902,274 T 962,274 T 1022,274 T 1082,274" fill="none" stroke="#FF9900" stroke-width="1.8" opacity="0.9" filter="url(#glow)">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-120 0" dur="2.6s" repeatCount="indefinite" />
+      </path>
+      <path d="M 362,274 Q 382,284 402,274 T 442,274 T 482,274 T 522,274 T 562,274 T 602,274 T 642,274 T 682,274 T 722,274 T 762,274 T 802,274 T 842,274 T 882,274 T 922,274 T 962,274 T 1002,274 T 1042,274" fill="none" stroke="#51A2DA" stroke-width="1" opacity="0.55">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-80 0" dur="1.8s" repeatCount="indefinite" />
+      </path>
+    </g>
+  </g>
+  <text x="372" y="266" class="mono" font-size="8.5" fill="#6E7681" letter-spacing="1">CARRIER // H-LINE</text>
+  <text x="948" y="266" text-anchor="end" class="mono" font-size="8.5" fill="#3FB950" letter-spacing="1">SNR +18.4 dB</text>
+</svg>
