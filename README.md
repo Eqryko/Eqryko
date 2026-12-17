@@ -17,6 +17,8 @@
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=1100&color=FF9900&center=true&vCenter=true&width=880&height=38&lines=Student+of+Computer%2C+Communications+and+Electronic+Engineering;%3E+systems+programming+%3A%3A+C+%2F+C%2B%2B+%2F+pointers+%26+memory_;%3E+embedded+hardware+%7C+networking+%7C+Fedora+KDE+Plasma+45_;%3E+deep-space+archive+%3A%3A+Project-Rendezvous+%5BTX+ACTIVE%5D_" alt="Typing SVG" />
   </a>
+  <br>
+  <sub><code>† ━━━ ✧ ━━━ ⋆｡°✩ ━━━ ✧ ━━━ †</code></sub>
 </div>
 
 <br>
@@ -50,6 +52,9 @@
 |  ',_,'  |         Core    : C / C++ / Py / Java
  '.     ,'          Mission : Project-Rendezvous
    '''''            Status  : Online // Building</pre>
+      <div align="right">
+        <img src="https://img.shields.io/badge/%E2%A0%80%E2%A0%80-0D1117?style=flat-square" height="12" alt="" /><img src="https://img.shields.io/badge/%E2%A0%80%E2%A0%80-161B22?style=flat-square" height="12" alt="" /><img src="https://img.shields.io/badge/%E2%A0%80%E2%A0%80-30363D?style=flat-square" height="12" alt="" /><img src="https://img.shields.io/badge/%E2%A0%80%E2%A0%80-484F58?style=flat-square" height="12" alt="" /><img src="https://img.shields.io/badge/%E2%A0%80%E2%A0%80-6E7681?style=flat-square" height="12" alt="" /><img src="https://img.shields.io/badge/%E2%A0%80%E2%A0%80-8B949E?style=flat-square" height="12" alt="" /><img src="https://img.shields.io/badge/%E2%A0%80%E2%A0%80-C9D1D9?style=flat-square" height="12" alt="" /><img src="https://img.shields.io/badge/%E2%A0%80%E2%A0%80-FF9900?style=flat-square" height="12" alt="" />
+      </div>
     </td>
     <td valign="middle">
       <a href="https://github.com/DenverCoder1/readme-typing-svg">
@@ -61,16 +66,20 @@
 
 </div>
 
----
+<div align="center">
+  <br>
+  <code>┈┈┈┈┈┈┈ ✦ † ✦ ┈┈┈┈┈┈┈</code>
+  <br><br>
+</div>
 
-## `0x0010 [.text] :: cat ~/include/eqryko.h`
+## `† 0x0010 [.text] :: cat ~/include/eqryko.h`
 
 ```c
 #ifndef __EQRYKO_H__
 #define __EQRYKO_H__
 
 /*
- * eqryko.h — active node manifest
+ * ✦ eqryko.h — active node manifest ✦
  *
  *   [head] -> [LOWLEVEL] -> [EMBEDDED] -> [NETWORK] -> NULL
  */
@@ -99,9 +108,13 @@ static const NodeConfig eqryko = {
 #endif /* __EQRYKO_H__ */
 ```
 
----
+<div align="center">
+  <br>
+  <code>┈┈┈┈┈┈┈ ✦ † ✦ ┈┈┈┈┈┈┈</code>
+  <br><br>
+</div>
 
-## `0x0020 [.rodata] :: ls -la ~/missions/`
+## `† 0x0020 [.rodata] :: ls -la ~/missions/`
 
 <div align="center">
 
@@ -134,9 +147,13 @@ static const NodeConfig eqryko = {
 
 </div>
 
----
+<div align="center">
+  <br>
+  <code>┈┈┈┈┈┈┈ ✦ † ✦ ┈┈┈┈┈┈┈</code>
+  <br><br>
+</div>
 
-## `0x0030 [.libs] :: which --all languages`
+## `† 0x0030 [.libs] :: which --all languages`
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cs,cpp,java,js,kotlin,php,py,lua&perline=9&theme=dark" alt="Main Languages" />
@@ -153,9 +170,13 @@ static const NodeConfig eqryko = {
 
 </div>
 
----
+<div align="center">
+  <br>
+  <code>┈┈┈┈┈┈┈ ✦ † ✦ ┈┈┈┈┈┈┈</code>
+  <br><br>
+</div>
 
-## `0x0040 [.heap] :: ls /etc/loadout.d/`
+## `† 0x0040 [.heap] :: ls /etc/loadout.d/`
 
 <div align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
@@ -164,7 +185,7 @@ static const NodeConfig eqryko = {
 </div>
 
 <details>
-<summary><b><code>[01] os.conf</code> — Operating Systems  <code>(11)</code></b></summary>
+<summary><b><code>† [01] os.conf</code> — Operating Systems  <code>(11)</code></b></summary>
 
 ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
 ![Slackware](https://img.shields.io/badge/Slackware-1C2232?style=flat-square&logo=linux&logoColor=white)
@@ -181,7 +202,7 @@ static const NodeConfig eqryko = {
 </details>
 
 <details>
-<summary><b><code>[02] toolchains.conf</code> — IDEs & Editors  <code>(11)</code></b></summary>
+<summary><b><code>† [02] toolchains.conf</code> — IDEs & Editors  <code>(11)</code></b></summary>
 
 ![Dev-C++](https://img.shields.io/badge/Dev--C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=flat-square&logo=android-studio&logoColor=white)
@@ -198,7 +219,7 @@ static const NodeConfig eqryko = {
 </details>
 
 <details>
-<summary><b><code>[03] hw-net.conf</code> — Hardware, Networking & Infra  <code>(08)</code></b></summary>
+<summary><b><code>† [03] hw-net.conf</code> — Hardware, Networking & Infra  <code>(08)</code></b></summary>
 
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=Arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=flat-square&logo=Raspberry-Pi)
@@ -212,7 +233,7 @@ static const NodeConfig eqryko = {
 </details>
 
 <details>
-<summary><b><code>[04] db.conf</code> — Databases  <code>(04)</code></b></summary>
+<summary><b><code>† [04] db.conf</code> — Databases  <code>(04)</code></b></summary>
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
@@ -222,7 +243,7 @@ static const NodeConfig eqryko = {
 </details>
 
 <details>
-<summary><b><code>[05] runtime.conf</code> — Frameworks, Build & Runtime  <code>(04)</code></b></summary>
+<summary><b><code>† [05] runtime.conf</code> — Frameworks, Build & Runtime  <code>(04)</code></b></summary>
 
 ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=.net&logoColor=white)
 ![Maven](https://img.shields.io/badge/apachemaven-C71A36.svg?style=flat-square&logo=apachemaven&logoColor=white)
@@ -232,7 +253,7 @@ static const NodeConfig eqryko = {
 </details>
 
 <details>
-<summary><b><code>[06] cad.conf</code> — CAD & Modeling  <code>(03)</code></b></summary>
+<summary><b><code>† [06] cad.conf</code> — CAD & Modeling  <code>(03)</code></b></summary>
 
 ![AutoCAD](https://img.shields.io/badge/autocad-%23E51050.svg?style=flat-square&logo=autocad&logoColor=white)
 ![SketchUp](https://img.shields.io/badge/SketchUp-%23005F9E.svg?style=flat-square&logo=sketchup&logoColor=white)
@@ -241,7 +262,7 @@ static const NodeConfig eqryko = {
 </details>
 
 <details>
-<summary><b><code>[07] design.conf</code> — 3D, Design & Docs  <code>(04)</code></b></summary>
+<summary><b><code>† [07] design.conf</code> — 3D, Design & Docs  <code>(04)</code></b></summary>
 
 ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=flat-square&logo=blender&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white)
@@ -251,7 +272,7 @@ static const NodeConfig eqryko = {
 </details>
 
 <details>
-<summary><b><code>[08] net-privacy.conf</code> — Browsers & Privacy  <code>(05)</code></b></summary>
+<summary><b><code>† [08] net-privacy.conf</code> — Browsers & Privacy  <code>(05)</code></b></summary>
 
 ![DuckDuckGo](https://img.shields.io/badge/duckduckgo-de5833?style=flat-square&logo=duckduckgo&logoColor=white)
 ![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=Firefox-Browser&logoColor=white)
@@ -261,9 +282,13 @@ static const NodeConfig eqryko = {
 
 </details>
 
----
+<div align="center">
+  <br>
+  <code>┈┈┈┈┈┈┈ ✦ † ✦ ┈┈┈┈┈┈┈</code>
+  <br><br>
+</div>
 
-## `0x0050 [.telemetry] :: btop --audio`
+## `† 0x0050 [.telemetry] :: btop --audio`
 
 <div align="center">
 
