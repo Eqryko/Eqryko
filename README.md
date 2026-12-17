@@ -5,9 +5,10 @@
 # :trollface: Howdy,
 <p align="center">
   I'm <br><br>
-  <img src="Eqryko.png" style="width: 20%"><br>
+  <img src="Eqryko.png" width="20%" alt="Eqryko"><br>
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=IT-student%20web%20and%20app%20developer;&font=Fira%20Code&center=true&width=440&height=45&color=ff9900&vCenter=true&pause=500&size=22" /></a>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=500&amp;color=FF9900&amp;center=true&amp;vCenter=true&amp;width=880&amp;height=45&amp;lines=Student+of+Computer%2C+Communications+and+Electronic+Engineering" alt="Typing SVG">
+  </a>
 </p>
 
 <div align="center">
