@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="assets/ban-top.png" width="100%" alt="Header" />
-</div>
-
-<div align="center">
+  <img src="assets/hero-banner.png" width="100%" alt="Eqryko Header" />
   <img src="https://img.shields.io/badge/NODE-EQRYKO%40ORBITAL-FF9900?style=flat-square&labelColor=0D1117" alt="Node" />
   <img src="https://img.shields.io/badge/OS-FEDORA_KDE_45-51A2DA?style=flat-square&labelColor=0D1117&logo=fedora&logoColor=51A2DA" alt="Fedora" />
   <img src="https://img.shields.io/badge/SYS-ONLINE-2EA043?style=flat-square&labelColor=0D1117" alt="Status" />
@@ -12,17 +9,11 @@
   <a href="https://github.com/Eqryko/Project-Rendezvous">
     <img src="https://img.shields.io/badge/TX-RENDEZVOUS-FF9900?style=flat-square&labelColor=0D1117" alt="Project-Rendezvous" />
   </a>
+  <br><br>
 </div>
 
-<br>
 
 <div align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=2200&pause=900&color=8B949E&center=true&vCenter=true&width=760&height=26&lines=%5B+OK+%5D+Kernel+image+loaded+--+%2Fboot%2Feqryko;ssh+eqryko%40orbital+--port%3D443+--cipher%3Damber;.%2Finit_profile+--tty%3D1+--env%3Dfedora-kde-45" alt="Boot Log" />
-  </a>
-  <br>
-  <img src="Eqryko.png" width="22%" alt="Eqryko" />
-  <br><br>
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=1100&color=FF9900&center=true&vCenter=true&width=880&height=38&lines=Student+of+Computer%2C+Communications+and+Electronic+Engineering;%3E+systems+programming+%3A%3A+C+%2F+C%2B%2B+%2F+pointers+%26+memory_;%3E+embedded+hardware+%7C+networking+%7C+Fedora+KDE+Plasma+45_;%3E+deep-space+archive+%3A%3A+Project-Rendezvous+%5BTX+ACTIVE%5D_" alt="Typing SVG" />
   </a>
