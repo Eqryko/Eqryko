@@ -278,11 +278,11 @@ static const NodeConfig eqryko = {
 
 <table>
   <tr>
-    <th align="left"><code>● ○ ○  tty4 :: btop --panel=commits --color=amber</code></th>
+    <th align="left" width="760"><code>● ○ ○  tty4 :: btop --panel=commits --color=amber</code></th>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Eqryko&bg_color=0D1117&color=ff9900&line=ff9900&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+      <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Eqryko&bg_color=0D1117&color=ff9900&line=ff9900&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
     </td>
   </tr>
 </table>
