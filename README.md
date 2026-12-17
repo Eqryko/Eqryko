@@ -18,7 +18,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=1100&color=FF9900&center=true&vCenter=true&width=880&height=38&lines=Student+of+Computer%2C+Communications+and+Electronic+Engineering;%3E+systems+programming+%3A%3A+C+%2F+C%2B%2B+%2F+pointers+%26+memory_;%3E+embedded+hardware+%7C+networking+%7C+Fedora+KDE+Plasma+45_;%3E+deep-space+archive+%3A%3A+Project-Rendezvous+%5BTX+ACTIVE%5D_" alt="Typing SVG" />
   </a>
   <br>
-  <sub><h3><code>† ━━━ ✧ ━━━ ⋆｡°✩ ━━━ ✧ ━━━ †</code></h3></sub>
+  <sub><h3><code>† ━━━ ✧ ━━━ ✧ ━━━ ✧ ━━━ ⋆｡°✩ ━━━ ✧ ━━━ ✧ ━━━ ✧ ━━━ †</code></h3></sub>
 </div>
 
 <br>
@@ -110,7 +110,7 @@ static const NodeConfig eqryko = {
 
 <div align="center">
   <br>
-  <h3><code>-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+ ✦ † ✦ -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-</code></h3>
+  <h3><code>-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+ ✦ † ✦ -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-</code></h3>
   <br><br>
 </div>
 
@@ -149,7 +149,7 @@ static const NodeConfig eqryko = {
 
 <div align="center">
   <br>
-  <h3><code>-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+ ✦ † ✦ -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-</code></h3>
+  <h3><code>-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+ ✦ † ✦ -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-</code></h3>
   <br><br>
 </div>
 
@@ -172,7 +172,7 @@ static const NodeConfig eqryko = {
 
 <div align="center">
   <br>
-  <h3><code>-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+ ✦ † ✦ -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-</code></h3>
+  <h3><code>-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+ ✦ † ✦ -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-</code></h3>
   <br><br>
 </div>
 
@@ -284,7 +284,7 @@ static const NodeConfig eqryko = {
 
 <div align="center">
   <br>
-  <h3><code>-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+ ✦ † ✦ -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-</code></h3>
+  <h3><code>-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+ ✦ † ✦ -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-</code></h3>
   <br><br>
 </div>
 
